@@ -1,3 +1,25 @@
+import discord
+import getpass
+import os
+import time
+import sys
+import subprocess
+import pyautogui
+import psutil
+import ctypes
+import pyperclip
+import threading
+import cv2
+import asyncio
+import numpy as np
+import mss
+import tempfile
+from pynput import keyboard
+from requests import get
+from discord.ui import Button, View
+from discord.ext import commands
+from datetime import datetime
+
 token = "YOUR DISCORD BOT TOKEN"
 username = getpass.getuser()
 ip = get('https://api.ipify.org').text
