@@ -1,6 +1,5 @@
 # KAT-Kind Access Trojan
 
-## COMPONENTS
 ## BUTTONS
 ### Disconnect ⛓️‍💥 (turns off the KAT)
 ### Shutdown ⏸️ (shutdowns the pc)
