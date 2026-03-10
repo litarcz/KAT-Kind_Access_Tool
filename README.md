@@ -1,4 +1,4 @@
-# KAT-Kind Access Trojan
+# KAT-Kind Access Tool
 
 # DISCLAIMER
 **KAT is for education/research purposes only. The author takes NO responsibility and/or liability for how you choose to use any of the tools/source code/any files provided.
