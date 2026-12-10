@@ -1,5 +1,5 @@
 # KAT-Kind Access Tool
-**Please do not try to use this. It is just a project of mine that i tried making for my own education. Yeah i published it but even the worst Anti-Virus WILL detect it. Good for messing with your friends. **
+**Please do not try to use this. It is just a project of mine that i tried making for my own education. Yeah i published it but even the worst Anti-Virus WILL detect it. Good for messing with your friends.**
 
 
 # DISCLAIMER
