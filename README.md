@@ -8,6 +8,7 @@
  By using KAT or any files included, you understand that you are AGREEING TO USE AT YOUR OWN RISK. Once again KAT and ALL files included are for EDUCATION and/or RESEARCH purposes ONLY.
  KAT is ONLY intended to be used on your own pentesting labs, or with explicit consent from the owner of the property being tested.** 
 
+
 ## BUTTONS
 ### Disconnect ⛓️‍💥 (turns off the KAT)
 ### Shutdown ⏸️ (shutdowns the pc)
@@ -19,7 +20,9 @@
 ### Keylog Stop ⌨️ (stops recording users input)
 ### Clean 🟢 (cleans the whole command chat)
 ## CHAT COMMANDS
-### !{command}
-### !download {file directory}
-### !upload {directory}
-### !wallpaper
+```
+!{command}
+!download {file directory}
+!upload {directory}
+!wallpaper
+```
